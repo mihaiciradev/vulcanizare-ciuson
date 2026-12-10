@@ -39,3 +39,20 @@ yarn-error.log*
 # typescript
 *.tsbuildinfo
 next-env.d.ts
+
+# windows
+Thumbs.db
+desktop.ini
+
+# claude code: personal settings (launch.json stays shared)
+.claude/settings.local.json
+
+# local notes, not part of the site
+/TODO.md
+
+# marketing exports (story images etc.), kept out of the repo and off the site
+/marketing/
+
+# old versions of the hero photo; everything in public/ goes live, so keep them out
+/public/images/tires2.jpg
+/public/images/tires_old.jpg
